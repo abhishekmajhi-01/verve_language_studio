@@ -1,0 +1,8 @@
+{
+  "name": "Verve Language Studio",
+  "description": "An editorial Japanese language learning studio featuring structured Beginner-to-Advanced courses, interactive flashcards, grammar exercises, practice quizzes, Gemini AI tutoring, neural pronunciation audio, XP streaks, and an admin course console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
